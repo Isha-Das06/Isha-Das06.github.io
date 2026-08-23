@@ -1,0 +1,13 @@
+# build output — regenerate with `python build.py`
+dist/
+
+# editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# python
+__pycache__/
+*.pyc
