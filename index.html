@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Inter:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23ff4d1f'/><text y='74' x='50' text-anchor='middle' font-size='64' font-family='Arial' font-weight='bold' fill='white'>I</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='%23ffc3da'/><path d='M14 26 L15 12 L27 20 Z M50 26 L49 12 L37 20 Z' fill='%23fff'/><path d='M17 24 L17.5 16 L25 21 Z M47 24 L46.5 16 L39 21 Z' fill='%23ff9fc4'/><ellipse cx='32' cy='35' rx='21' ry='18' fill='%23fff'/><circle cx='24' cy='33' r='3' fill='%230e0e0e'/><circle cx='40' cy='33' r='3' fill='%230e0e0e'/><circle cx='25.2' cy='31.8' r='1' fill='%23fff'/><circle cx='41.2' cy='31.8' r='1' fill='%23fff'/><ellipse cx='16' cy='39' rx='4' ry='2.6' fill='%23ffb3d1'/><ellipse cx='48' cy='39' rx='4' ry='2.6' fill='%23ffb3d1'/><path d='M32 39 l-2.6 2 h5.2 Z' fill='%23ff7aae'/><path d='M27 44 q5 4 10 0' stroke='%230e0e0e' stroke-width='1.8' fill='none' stroke-linecap='round'/></svg>">
 </head>
 <body>
 
@@ -19,6 +19,7 @@
   <a class="brand" href="#top">Isha</a>
   <nav>
     <a href="#work">Work</a>
+    <a href="#hacks">Hackathons</a>
     <a href="#skills">Skills</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -48,9 +49,9 @@
         </div>
         <div class="trust">
           <div class="stack">
-            <span>RS</span><span>C</span><span>PY</span><span>SQL</span><span class="n">+7</span>
+            <span>RS</span><span>C++</span><span>PY</span><span>TS</span><span class="n">+11</span>
           </div>
-          <p>Seven systems projects, each built from a blank file</p>
+          <p>Twelve projects from a blank file · three hackathon podiums</p>
         </div>
       </div>
     </div>
@@ -58,6 +59,7 @@
     <aside class="rail">
       <nav>
         <a href="#work">Work</a>
+        <a href="#hacks">Hackathons</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -124,13 +126,25 @@
 <section class="sec" id="work">
   <div class="wrap">
     <div class="head" data-rv>
-      <h2>Selected work<sup>(07)</sup></h2>
+      <h2>Selected work<sup id="work-count">(12)</sup></h2>
       <div class="r">
-        <p>Seven projects, each designed from a blank file. Decoder, validator, register allocator and instruction encoder are all mine.</p>
+        <p>Twelve projects, each designed from a blank file — engines and runtimes on one side, interfaces built without a framework on the other. No dependency does the interesting part.</p>
         <p style="margin-top:10px"><a href="https://github.com/Isha-Das06" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line-2);color:var(--ink)">All projects on GitHub ↗</a></p>
       </div>
     </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects" data-rv></div>
     <div class="work" id="work-list"></div>
+  </div>
+</section>
+
+<!-- ============ HACKATHONS ============ -->
+<section class="sec" id="hacks" style="padding-top:0">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <h2>Hackathons,<br>and what they gave me</h2>
+      <div class="r"><p>Three weekends in 2026, three things to put on a shelf. One of them I built entirely alone and it still beat the teams.</p></div>
+    </div>
+    <div class="awards" id="awards"></div>
   </div>
 </section>
 
@@ -138,7 +152,7 @@
 <section class="sec" id="skills">
   <div class="wrap">
     <div class="head" data-rv>
-      <h2>Five things<br>I do well</h2>
+      <h2>Six things<br>I do well</h2>
       <div class="r"><p>The layers I actually enjoy working in, and the tools I reach for in each.</p></div>
     </div>
     <div class="svc" data-rv>
@@ -170,6 +184,12 @@
         <span class="num">05</span>
         <h3>Data &amp; query engines</h3>
         <p>Logical optimizer rules for Apache DataFusion, static analysis over pandas, and the planning work that makes an aggregate parallelizable.</p>
+        <span class="go">↗</span>
+      </div>
+      <div class="svc-row">
+        <span class="num">06</span>
+        <h3>Front-end &amp; motion</h3>
+        <p>Canvas, Tailwind and vanilla JS — procedural backgrounds, interactive product models and hand-built motion layers, with no framework and no build step.</p>
         <span class="go">↗</span>
       </div>
     </div>
@@ -212,6 +232,7 @@
         <p class="lead">I'm Isha. I care about the layer everyone else is happy to treat as magic.</p>
         <p>Compilers, kernels, storage engines. My favourite kind of project is taking something everyone treats as a black box and rebuilding it until it isn't one — a WebAssembly engine, a TCP server rearchitected around io_uring, a logical optimizer rule that makes an aggregate parallelizable.</p>
         <p>The other half of my brain is doing a BBA, so I'm also the person in the room asking who is actually going to use this. I'm five years into a Waterloo–Laurier double degree: a BCS from Waterloo and a BBA from Laurier, taken concurrently.</p>
+        <p>Outside coursework I run <b>Freight Flow</b>, a small automation consultancy for freight and logistics operators, and I design and build the front end of things myself — same instinct, different layer. The landing pages in my work have no framework and no build step for the same reason the WebAssembly engine has no dependencies.</p>
         <p>Before that, two summers of industrial engineering in Dhaka — SMED studies, spaghetti diagrams and Power BI dashboards on factory floors. It turns out finding the top three downtime drivers on a noodle packaging line and profiling a hot loop are the same job.</p>
       </div>
 
@@ -232,15 +253,15 @@
 
         <div class="kitgroup">
           <h5>Languages</h5>
-          <ul class="kit"><li>Java</li><li>Python</li><li>C/C++</li><li>JavaScript</li><li>HTML/CSS</li><li>R</li></ul>
+          <ul class="kit"><li>Java</li><li>Python</li><li>C/C++</li><li>Rust</li><li>JavaScript</li><li>Dart</li><li>HTML/CSS</li><li>R</li></ul>
         </div>
         <div class="kitgroup">
           <h5>Frameworks</h5>
-          <ul class="kit"><li>React</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>JUnit</li><li>Material-UI</li><li>WordPress</li></ul>
+          <ul class="kit"><li>React</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>Tailwind CSS</li><li>Flutter</li><li>JUnit</li><li>Material-UI</li><li>WordPress</li></ul>
         </div>
         <div class="kitgroup">
           <h5>Developer tools</h5>
-          <ul class="kit"><li>Git</li><li>Docker</li><li>TravisCI</li><li>Google Cloud Platform</li><li>VS Code</li><li>Visual Studio</li><li>PyCharm</li><li>IntelliJ</li><li>Eclipse</li></ul>
+          <ul class="kit"><li>Git</li><li>Docker</li><li>CMake</li><li>n8n</li><li>Power BI</li><li>TravisCI</li><li>Google Cloud Platform</li><li>VS Code</li><li>Visual Studio</li><li>PyCharm</li><li>IntelliJ</li></ul>
         </div>
         <div class="kitgroup">
           <h5>Libraries</h5>
@@ -252,12 +273,37 @@
         </div>
         <div class="kitgroup">
           <h5>Databases</h5>
-          <ul class="kit"><li>SQL (Postgres)</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li></ul>
+          <ul class="kit"><li>SQL (Postgres)</li><li>pgvector</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li><li>SQLite</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>Creative</h5>
+          <ul class="kit"><li>DaVinci Resolve</li><li>Fusion</li><li>After Effects</li><li>Motion graphics</li><li>Colour grading</li></ul>
         </div>
       </div>
     </div>
 
     <div class="tl" data-rv>
+      <div class="tl-item">
+        <p class="when">2026 — Present</p>
+        <div>
+          <h4>Founder</h4>
+          <p class="where">Freight Flow · AI &amp; Workflow Automation · Waterloo, ON</p>
+          <ul>
+            <li>Run an n8n automation consultancy for freight and logistics operators, owning the whole engagement — discovery, scoping, build and handoff.</li>
+            <li>Shipped 3 pilot builds — load-board intake, carrier onboarding and invoice reconciliation — cutting one client's manual dispatch entry from ~9 hours a week to ~40 minutes.</li>
+            <li>Built a pre-engagement audit step and used it to advise 2 prospects <em>against</em> automating, because the process underneath wasn't stable yet.</li>
+            <li>Closed the first 3 clients through direct outreach at a 6% reply-to-call rate.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <p class="when">Oct 2024 — Present</p>
+        <div>
+          <h4>Assistant Merchandiser</h4>
+          <p class="where">Texnet BD · Dhaka, Bangladesh</p>
+          <ul><li>Export-oriented apparel merchandising: order follow-up, costing support and coordination between buyers and the production floor.</li></ul>
+        </div>
+      </div>
       <div class="tl-item">
         <p class="when">Jul 2025</p>
         <div>
@@ -298,7 +344,23 @@
           <ul><li>The half of the degree that keeps asking who the user is.</li></ul>
         </div>
       </div>
+      <div class="tl-item">
+        <p class="when">2023</p>
+        <div>
+          <h4>Organizer, Community Blood Donation Drive</h4>
+          <p class="where">Dhaka, Bangladesh</p>
+          <ul><li>Organised a neighbourhood donation drive during the dengue outbreak, when the city's blood supply was under real strain.</li></ul>
+        </div>
+      </div>
     </div>
+
+    <div class="roles-head" data-rv>
+      <h3>Ambassadorships &amp; teams</h3>
+      <p>Programs I represent on campus, and the student engineering teams I build with.</p>
+    </div>
+    <div class="roles" id="roles-amb" data-rv></div>
+    <h4 class="roles-sub" data-rv>Student design teams · University of Waterloo</h4>
+    <div class="roles two" id="roles-team" data-rv></div>
   </div>
 </section>
 
@@ -309,7 +371,7 @@
       <h2>Off the clock</h2>
       <div class="r"><p>The non-technical half, for anyone who reads this far.</p></div>
     </div>
-    <div class="pgrid" data-rv>
+    <div class="pgrid four" data-rv>
       <div class="card">
         <h5>The basics</h5>
         <div class="fact"><span class="e">🎨</span><span class="l">favourite colour</span><span class="v" style="color:#FFA8C9">pastel pink</span></div>
@@ -328,6 +390,14 @@
         </a>
         <a class="track" href="https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB" target="_blank" rel="noopener">
           <span class="n">03</span><span><b>BIRDS OF A FEATHER</b><span>Billie Eilish</span></span>
+        </a>
+      </div>
+
+      <div class="card">
+        <h5>The other craft</h5>
+        <p class="plain-lead">I edit video — DaVinci Resolve, Fusion and After Effects. Motion graphics is where the design half of me goes when it isn't in a browser.</p>
+        <a class="track" href="https://www.instagram.com/i.s.h.aa./" target="_blank" rel="noopener">
+          <span class="n">▶</span><span><b>@i.s.h.aa.</b><span>debut edit · 8,000 views</span></span>
         </a>
       </div>
 
@@ -389,6 +459,7 @@
       <div class="foot-col">
         <h6>Pages</h6>
         <a href="#work">Work</a>
+        <a href="#hacks">Hackathons</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
