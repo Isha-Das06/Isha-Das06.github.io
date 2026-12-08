@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isha Das</title>
+<meta name="description" content="An isometric room you can click around. Every object is a piece of the portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🌸</text></svg>">
+</head>
+<body>
+
+  <!-- ================= the room ================= -->
+  <div id="stage">
+    <svg id="scene" preserveAspectRatio="xMidYMid meet" role="img"
+         aria-label="An isometric bedroom. Click the furniture to read the portfolio.">
+      <g id="cam"></g>
+    </svg>
+  </div>
+
+  <!-- ================= chrome ================= -->
+  <header id="topbar">
+    <div class="brand">
+      <span class="bmark">&#9825;</span>
+      <span><b id="who">…</b><i id="tagline"></i></span>
+    </div>
+    <nav id="nav" aria-label="Portfolio sections"></nav>
+    <div class="right">
+      <button id="tod" class="ghost" title="Day / night">&#9728; day</button>
+      <a id="resume-link" class="solid" href="#" target="_blank" rel="noopener">Just the résumé</a>
+    </div>
+  </header>
+
+  <div id="hud">
+    <div class="found">
+      <span id="counter">0 / 8</span>
+      <div id="hearts"></div>
+    </div>
+    <div class="zoom">
+      <button id="zoom-out" aria-label="Zoom out">&minus;</button>
+      <button id="zoom-reset" aria-label="Reset view">&#9711;</button>
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+
+  <p id="hint">drag to look around &middot; scroll to zoom</p>
+
+  <!-- ================= overlays ================= -->
+  <div id="scrim"></div>
+  <aside id="panel" aria-hidden="true" aria-live="polite"></aside>
+
+  <div id="bubble"></div>
+  <div id="toast"></div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <div id="intro">
+    <div class="card">
+      <div class="sparkle">&#10022;</div>
+      <h1>welcome to my room</h1>
+      <p>Eight things in here are worth clicking. Find them all and you have
+         basically read my whole portfolio.</p>
+      <p class="tiny">In a hurry? The résumé button up top skips the whole game.</p>
+      <button id="enter">come in &#9825;</button>
+    </div>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/iso.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

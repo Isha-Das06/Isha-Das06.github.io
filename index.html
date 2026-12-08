@@ -1,75 +1,424 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Isha Das</title>
-<meta name="description" content="An isometric room you can click around. Every object is a piece of the portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isha Das | Software Engineer — Waterloo &amp; Laurier</title>
+<meta name="description" content="Portfolio of Isha Das, a software engineer building compilers, runtimes and storage engines. Waterloo-Laurier double degree, BCS and BBA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🌸</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Inter:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23ff4d1f'/><text y='74' x='50' text-anchor='middle' font-size='64' font-family='Arial' font-weight='bold' fill='white'>I</text></svg>">
 </head>
 <body>
 
-  <!-- ================= the room ================= -->
-  <div id="stage">
-    <svg id="scene" preserveAspectRatio="xMidYMid meet" role="img"
-         aria-label="An isometric bedroom. Click the furniture to read the portfolio.">
-      <g id="cam"></g>
-    </svg>
+<div id="loader"><span>ISHA</span></div>
+
+<header id="bar">
+  <a class="brand" href="#top">Isha</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="pill" href="mailto:ishadas2006@gmail.com">Get in touch <i>↗</i></a>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="panel">
+    <div class="hero-left">
+      <a class="chip" href="#top">
+        <img src="assets/isha-avatar.png" alt="Isha Das">
+        <b>Isha</b>
+      </a>
+
+      <h2 class="bigname" aria-hidden="true">ISHA</h2>
+      <img class="portrait" src="assets/isha-hero.png" alt="Illustrated portrait of Isha Das">
+
+      <div class="hero-foot">
+        <div>
+          <p class="mono">Software engineer</p>
+          <div class="cta-row">
+            <a class="pill" href="#work">View my work <i>↓</i></a>
+            <a class="pill line" href="mailto:ishadas2006@gmail.com">Get in touch</a>
+          </div>
+        </div>
+        <div class="trust">
+          <div class="stack">
+            <span>RS</span><span>C</span><span>PY</span><span>SQL</span><span class="n">+7</span>
+          </div>
+          <p>Seven systems projects, each built from a blank file</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="rail">
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <h1>Hi, I'm <em>Isha</em>. I build things at the layer where software stops being an <em>abstraction</em>.</h1>
+
+      <ul class="checks">
+        <li>Compilers &amp; runtimes</li>
+        <li>Kernels &amp; storage engines</li>
+        <li>Measured, not guessed</li>
+      </ul>
+
+      <div class="resume-card">
+        <p class="mono mute">Résumé</p>
+        <div class="who">
+          <img src="assets/isha-avatar.png" alt="">
+          <div>
+            <b>Isha Das</b>
+            <span>Software engineer · BCS Waterloo × BBA Laurier</span>
+          </div>
+        </div>
+        <a class="pill" href="https://ishaxdas.tiiny.site/" target="_blank" rel="noopener">Read my CV <i>↗</i></a>
+        <p class="mono mute">View online · one page</p>
+      </div>
+
+      <div class="avail">
+        <p class="mono mute"><span class="dot"></span> Available for work</p>
+        <p style="font-size:.84rem">Internships &amp; co-op · Summer 2027</p>
+      </div>
+    </aside>
   </div>
+</section>
 
-  <!-- ================= chrome ================= -->
-  <header id="topbar">
-    <div class="brand">
-      <span class="bmark">&#9825;</span>
-      <span><b id="who">…</b><i id="tagline"></i></span>
-    </div>
-    <nav id="nav" aria-label="Portfolio sections"></nav>
-    <div class="right">
-      <button id="tod" class="ghost" title="Day / night">&#9728; day</button>
-      <a id="resume-link" class="solid" href="#" target="_blank" rel="noopener">Just the résumé</a>
-    </div>
-  </header>
+<!-- ============ MARQUEE ============ -->
+<div class="marq" aria-hidden="true">
+  <div class="marq-track" id="marq"></div>
+</div>
 
-  <div id="hud">
-    <div class="found">
-      <span id="counter">0 / 8</span>
-      <div id="hearts"></div>
-    </div>
-    <div class="zoom">
-      <button id="zoom-out" aria-label="Zoom out">&minus;</button>
-      <button id="zoom-reset" aria-label="Reset view">&#9711;</button>
-      <button id="zoom-in" aria-label="Zoom in">+</button>
-    </div>
-  </div>
-
-  <p id="hint">drag to look around &middot; scroll to zoom</p>
-
-  <!-- ================= overlays ================= -->
-  <div id="scrim"></div>
-  <aside id="panel" aria-hidden="true" aria-live="polite"></aside>
-
-  <div id="bubble"></div>
-  <div id="toast"></div>
-  <div id="confetti" aria-hidden="true"></div>
-
-  <div id="intro">
-    <div class="card">
-      <div class="sparkle">&#10022;</div>
-      <h1>welcome to my room</h1>
-      <p>Eight things in here are worth clicking. Find them all and you have
-         basically read my whole portfolio.</p>
-      <p class="tiny">In a hurry? The résumé button up top skips the whole game.</p>
-      <button id="enter">come in &#9825;</button>
+<!-- ============ TRIPLE ============ -->
+<section class="sec" style="padding-block:clamp(48px,5vw,80px)">
+  <div class="wrap">
+    <p style="font-size:clamp(1.3rem,2.4vw,2.2rem);font-weight:600;letter-spacing:-.03em;max-width:24ch;margin-bottom:46px" data-rv>
+      Most software is a black box because nobody opened it. I open it.
+    </p>
+    <div class="triple" data-rv>
+      <div>
+        <h4>What I build</h4>
+        <p>Interpreters, JIT compilers, network servers and query planners — written from scratch, in Rust, C and Python, with no dependencies doing the interesting part.</p>
+      </div>
+      <div>
+        <h4>How I work</h4>
+        <p>Every claim here has a number behind it. Conformance suites, syscall counts, replayed traffic — if I can't measure it, I don't ship the sentence.</p>
+      </div>
+      <div>
+        <h4>What I'm after</h4>
+        <p>Teams working close to the metal or close to the data. The other half of my brain is doing a BBA, so I'll also ask who's actually going to use this. <a href="#about">About me</a></p>
+      </div>
     </div>
   </div>
+</section>
 
-  <script src="js/content.js"></script>
-  <script src="js/iso.js"></script>
-  <script src="js/room.js"></script>
-  <script src="js/app.js"></script>
+<!-- ============ WORK ============ -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <h2>Selected work<sup>(07)</sup></h2>
+      <div class="r">
+        <p>Seven projects, each designed from a blank file. Decoder, validator, register allocator and instruction encoder are all mine.</p>
+        <p style="margin-top:10px"><a href="https://github.com/Isha-Das06" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line-2);color:var(--ink)">All projects on GitHub ↗</a></p>
+      </div>
+    </div>
+    <div class="work" id="work-list"></div>
+  </div>
+</section>
+
+<!-- ============ SKILLS / SERVICES ============ -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <h2>Five things<br>I do well</h2>
+      <div class="r"><p>The layers I actually enjoy working in, and the tools I reach for in each.</p></div>
+    </div>
+    <div class="svc" data-rv>
+      <div class="svc-row">
+        <span class="num">01</span>
+        <h3>Systems programming</h3>
+        <p>Interpreters, baseline JIT compilers, register allocation and x86-64 instruction encoding — ~10,000 lines of Rust with no dependencies.</p>
+        <span class="go">↗</span>
+      </div>
+      <div class="svc-row">
+        <span class="num">02</span>
+        <h3>Performance engineering</h3>
+        <p>io_uring, epoll, syscall accounting and honest benchmark methodology. Isolating what a rewrite actually buys you versus a drop-in port.</p>
+        <span class="go">↗</span>
+      </div>
+      <div class="svc-row">
+        <span class="num">03</span>
+        <h3>Backend &amp; infrastructure</h3>
+        <p>Durable execution, write-ahead journalling, idempotency keys and Docker. Workflows that survive a deploy, an OOM and a retry.</p>
+        <span class="go">↗</span>
+      </div>
+      <div class="svc-row">
+        <span class="num">04</span>
+        <h3>AI &amp; LLM systems</h3>
+        <p>Agentic loops, RAG, vector stores and MCP — built so the model is allowed to be wrong and the harness catches it before production does.</p>
+        <span class="go">↗</span>
+      </div>
+      <div class="svc-row">
+        <span class="num">05</span>
+        <h3>Data &amp; query engines</h3>
+        <p>Logical optimizer rules for Apache DataFusion, static analysis over pandas, and the planning work that makes an aggregate parallelizable.</p>
+        <span class="go">↗</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <h2>Four moves,<br>blank file to shipped</h2>
+      <div class="r"><p>How a project gets from an idea I can't stop thinking about to something with a number next to it.</p></div>
+    </div>
+    <div class="steps" data-rv>
+      <div class="step">
+        <div><p class="mono">01 · Read the spec</p></div>
+        <div><h3>Open it</h3><p>Read the actual specification, not the blog post about it. The WebAssembly spec, the io_uring man pages, the DataFusion issue thread.</p></div>
+      </div>
+      <div class="step">
+        <div><p class="mono">02 · Smallest real thing</p></div>
+        <div><h3>Build it</h3><p>A conformant interpreter before a compiler. A working epoll baseline before the ring. The boring version has to pass first.</p></div>
+      </div>
+      <div class="step">
+        <div><p class="mono">03 · Measure</p></div>
+        <div><h3>Prove it</h3><p>Conformance suites, kernel entries per request, replayed traffic. Numbers that would embarrass me if they were wrong.</p></div>
+      </div>
+      <div class="step dark">
+        <div><p class="mono">04 · Keep it honest</p></div>
+        <div><h3>Ship it</h3><p>Open source, with the benchmark methodology in the README so you can disagree with me using your own machine.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="about-grid" data-rv>
+      <div class="body">
+        <p class="lead">I'm Isha. I care about the layer everyone else is happy to treat as magic.</p>
+        <p>Compilers, kernels, storage engines. My favourite kind of project is taking something everyone treats as a black box and rebuilding it until it isn't one — a WebAssembly engine, a TCP server rearchitected around io_uring, a logical optimizer rule that makes an aggregate parallelizable.</p>
+        <p>The other half of my brain is doing a BBA, so I'm also the person in the room asking who is actually going to use this. I'm five years into a Waterloo–Laurier double degree: a BCS from Waterloo and a BBA from Laurier, taken concurrently.</p>
+        <p>Before that, two summers of industrial engineering in Dhaka — SMED studies, spaghetti diagrams and Power BI dashboards on factory floors. It turns out finding the top three downtime drivers on a noodle packaging line and profiling a hot loop are the same job.</p>
+      </div>
+
+      <div class="cv">
+        <p class="mono mute" style="margin-bottom:16px">My résumé</p>
+        <div class="who">
+          <img src="assets/isha-avatar.png" alt="">
+          <div>
+            <b>Isha Das</b>
+            <span>Software engineer · Waterloo, ON</span>
+          </div>
+        </div>
+        <div class="btns">
+          <a class="pill" href="https://ishaxdas.tiiny.site/" target="_blank" rel="noopener">View résumé <i>↗</i></a>
+          <a class="pill line" href="mailto:ishadas2006@gmail.com">Email me</a>
+        </div>
+        <p class="meta">One page · Waterloo, Canada</p>
+
+        <div class="kitgroup">
+          <h5>Languages</h5>
+          <ul class="kit"><li>Java</li><li>Python</li><li>C/C++</li><li>JavaScript</li><li>HTML/CSS</li><li>R</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>Frameworks</h5>
+          <ul class="kit"><li>React</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>JUnit</li><li>Material-UI</li><li>WordPress</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>Developer tools</h5>
+          <ul class="kit"><li>Git</li><li>Docker</li><li>TravisCI</li><li>Google Cloud Platform</li><li>VS Code</li><li>Visual Studio</li><li>PyCharm</li><li>IntelliJ</li><li>Eclipse</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>Libraries</h5>
+          <ul class="kit"><li>pandas</li><li>NumPy</li><li>Matplotlib</li><li>scikit-learn</li><li>TensorFlow</li><li>PyTorch</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>AI / LLM</h5>
+          <ul class="kit"><li>LangChain</li><li>LangGraph</li><li>LlamaIndex</li><li>RAG</li><li>Agentic AI</li><li>Vector databases</li><li>Embedding models</li><li>MCP</li></ul>
+        </div>
+        <div class="kitgroup">
+          <h5>Databases</h5>
+          <ul class="kit"><li>SQL (Postgres)</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl" data-rv>
+      <div class="tl-item">
+        <p class="when">Jul 2025</p>
+        <div>
+          <h4>Industrial Engineering Intern</h4>
+          <p class="where">Nestlé · Dhaka, Bangladesh</p>
+          <ul>
+            <li>Ran a SMED study on a Maggi noodle packaging line, mapping 12 changeover steps and proposing setup changes projected to cut changeover time by ~18%.</li>
+            <li>Applied spaghetti diagram analysis to the plant layout, finding a station rearrangement projected to cut operator travel distance by ~20%.</li>
+            <li>Root-caused recurring line stoppages with fishbone and 5-Why analysis, isolating the top 3 downtime drivers for engineering follow-up.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <p class="when">Jun — Jul 2025</p>
+        <div>
+          <h4>Industrial Engineering &amp; Automation Intern</h4>
+          <p class="where">Dan Foods · Dhaka, Bangladesh</p>
+          <ul>
+            <li>Built a Power BI dashboard tracking daily throughput, downtime and OEE, cutting the operations team's manual reporting by ~2 hours a week.</li>
+            <li>Ran 15+ cycle-time observations on a high-volume packaging line, generating the data behind line-balancing and standardized-work reviews.</li>
+            <li>Led a 5S/lean audit across 6 stations, identifying material-flow bottlenecks and driving the corrective action follow-up.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <p class="when">2026 — 2031</p>
+        <div>
+          <h4>BCS, Computer Science</h4>
+          <p class="where">University of Waterloo</p>
+          <ul><li>Waterloo–Laurier Double Degree: a BCS from Waterloo and a BBA from Laurier, taken concurrently over five years.</li></ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <p class="when">2026 — 2031</p>
+        <div>
+          <h4>BBA, Business Administration</h4>
+          <p class="where">Wilfrid Laurier University</p>
+          <ul><li>The half of the degree that keeps asking who the user is.</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERSONAL ============ -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <h2>Off the clock</h2>
+      <div class="r"><p>The non-technical half, for anyone who reads this far.</p></div>
+    </div>
+    <div class="pgrid" data-rv>
+      <div class="card">
+        <h5>The basics</h5>
+        <div class="fact"><span class="e">🎨</span><span class="l">favourite colour</span><span class="v" style="color:#FFA8C9">pastel pink</span></div>
+        <div class="fact"><span class="e">🍜</span><span class="l">comfort food</span><span class="v">ramen</span></div>
+        <div class="fact"><span class="e">🧋</span><span class="l">fuel</span><span class="v">brown sugar boba</span></div>
+        <div class="fact"><span class="e">🐈</span><span class="l">supervisor</span><span class="v">Mochi</span></div>
+      </div>
+
+      <div class="card">
+        <h5>On repeat</h5>
+        <a class="track" href="https://open.spotify.com/track/3AWDeHLc88XogCaCnZQLVI" target="_blank" rel="noopener">
+          <span class="n">01</span><span><b>Cry For Me</b><span>The Weeknd</span></span>
+        </a>
+        <a class="track" href="https://open.spotify.com/track/46kspZSY3aKmwQe7O77fCC" target="_blank" rel="noopener">
+          <span class="n">02</span><span><b>we can't be friends (wait for your love)</b><span>Ariana Grande</span></span>
+        </a>
+        <a class="track" href="https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB" target="_blank" rel="noopener">
+          <span class="n">03</span><span><b>BIRDS OF A FEATHER</b><span>Billie Eilish</span></span>
+        </a>
+      </div>
+
+      <div class="card">
+        <h5>Also true</h5>
+        <ul class="plain">
+          <li>I debug best at 2am, which I am told is not a personality</li>
+          <li>Will explain isometric projection to anyone who stands still</li>
+          <li>My other portfolio is an isometric room with no game engine and no asset pack — every object is SVG I drew in code</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="faq-grid">
+      <div data-rv>
+        <h2 style="font-size:var(--h-2)">Questions,<br>answered</h2>
+        <p class="mute" style="font-size:.88rem;margin:22px 0;max-width:34ch">Still curious? Write a few lines and I'll reply — I actually do.</p>
+        <a class="pill" href="mailto:ishadas2006@gmail.com">Write to me <i>↗</i></a>
+      </div>
+      <div data-rv id="faq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta" data-rv>
+      <div class="cta-main">
+        <h2>Your next <em>hard problem</em> starts with a conversation.</h2>
+        <div class="cta-bot">
+          <a class="pill" href="mailto:ishadas2006@gmail.com">Write to me <i>↗</i></a>
+          <div>
+            <p class="mono"><span class="dot"></span> Open to internships &amp; co-op</p>
+            <a href="mailto:ishadas2006@gmail.com">ishadas2006@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="cta-img">
+        <img src="assets/isha-hero.png" alt="Illustrated portrait of Isha Das">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h3>Let's build something that isn't a black box.</h3>
+        <a class="pill ghost" href="mailto:ishadas2006@gmail.com" style="margin-top:22px">ishadas2006@gmail.com <i>↗</i></a>
+      </div>
+      <div class="foot-col">
+        <h6>Pages</h6>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h6>Elsewhere</h6>
+        <a href="https://github.com/Isha-Das06" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/isha-das-8b693b421/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://ishaxdas.tiiny.site/" target="_blank" rel="noopener">Résumé ↗</a>
+        <a href="room/">The isometric room ↗</a>
+      </div>
+      <div class="foot-col">
+        <h6>Status</h6>
+        <p><span class="dot"></span> Available for work</p>
+        <p>Internships &amp; co-op</p>
+        <p>Waterloo, Canada</p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr"></span> Isha Das</span>
+      <span>Built from a blank file</span>
+    </div>
+  </div>
+</footer>
+
+<div id="mochi">
+  <button type="button" aria-label="Pet Mochi">🐱</button>
+  <div class="say"></div>
+</div>
+
+<script src="js/site.js"></script>
 </body>
 </html>
